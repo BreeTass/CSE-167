@@ -1,32 +1,37 @@
-# Prerequisites
-*.d
 
-# Compiled Object files
-*.slo
-*.lo
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+build/
+cmake-build-*/
+
+# Third-party GLM library
+**/include/glm/
+
+# Compiled executables
+*.exe
+
+# Compiled object files
 *.o
 *.obj
 
-# Precompiled Headers
-*.gch
-*.pch
+# Debug and release build directories
+Debug/
+Release/
+x64/
+x86/
 
-# Compiled Dynamic libraries
-*.so
-*.dylib
-*.dll
+# IDE files
+.vs/
+.idea/
 
-# Fortran module files
-*.mod
-*.smod
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
 
-# Compiled Static libraries
-*.lai
-*.la
-*.a
-*.lib
-
-# Executables
-*.exe
-*.out
-*.app
+# Logs and temporary files
+*.log
+*.tmp
